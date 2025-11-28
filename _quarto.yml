@@ -1,0 +1,11 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "mammalcol"
+  site-url: "https://dlizcano.github.io/mammalcol_presentation"
+  
+format:
+  html:
+    theme: default
